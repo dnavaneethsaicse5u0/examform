@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -10,75 +9,84 @@
 <body>
 
 <div class="container">
-<h1>Exam User Registration Form</h1>
+    <h1>Exam User Registration Form</h1>
 
-<form id="registrationForm">
+    <form id="registrationForm">
 
-<label>First Name</label>
-<input type="text" id="fname">
+        <label for="fname">First Name</label>
+        <input type="text" id="fname" placeholder="Enter First Name" required>
 
-<label>Last Name</label>
-<input type="text" id="lname">
+        <label for="lname">Last Name</label>
+        <input type="text" id="lname" placeholder="Enter Last Name" required>
 
-<label>Father Name</label>
-<input type="text" id="father">
+        <label for="father">Father's Name</label>
+        <input type="text" id="father" placeholder="Enter Father's Name" required>
 
-<label>Mother Name</label>
-<input type="text" id="mother">
+        <label for="mother">Mother's Name</label>
+        <input type="text" id="mother" placeholder="Enter Mother's Name" required>
 
-<label>Date of Birth</label>
-<input type="date" id="dob">
+        <label for="email">Email</label>
+        <input type="email" id="email" placeholder="Enter Email" required>
 
-<h2>Education Details</h2>
+        <label for="mobile">Mobile Number</label>
+        <input type="tel" id="mobile" placeholder="Enter 10-digit Mobile Number"
+               pattern="[0-9]{10}" required>
 
-<table>
-<thead>
-<tr>
-<th>Qualification</th>
-<th>Board/University</th>
-<th>Year</th>
-<th>Percentage</th>
-</tr>
-</thead>
+        <label for="dob">Date of Birth</label>
+        <input type="date" id="dob" required>
 
-<tbody>
+        <h2>Education Details</h2>
 
-<tr>
-<td><input type="text" id="qual10" placeholder="10th"></td>
-<td><input type="text" id="board10"></td>
-<td><input type="number" id="year10"></td>
-<td><input type="number" id="per10"></td>
-</tr>
+        <table border="1">
+            <thead>
+                <tr>
+                    <th>Qualification</th>
+                    <th>Board/University</th>
+                    <th>Year</th>
+                    <th>Percentage</th>
+                </tr>
+            </thead>
 
-<tr>
-<td><input type="text" id="qual12" placeholder="12th"></td>
-<td><input type="text" id="board12"></td>
-<td><input type="number" id="year12"></td>
-<td><input type="number" id="per12"></td>
-</tr>
+            <tbody>
 
-<tr>
-<td><input type="text" id="qualug" placeholder="Graduation"></td>
-<td><input type="text" id="boardug"></td>
-<td><input type="number" id="yearug"></td>
-<td><input type="number" id="perug"></td>
-</tr>
+                <tr>
+                    <td><input type="text" id="qual10" value="10th" readonly></td>
+                    <td><input type="text" id="board10" required></td>
+                    <td><input type="number" id="year10" min="1990" max="2035" required></td>
+                    <td><input type="number" id="per10" min="0" max="100" step="0.01" required></td>
+                </tr>
 
-</tbody>
-</table>
+                <tr>
+                    <td><input type="text" id="qual12" value="12th" readonly></td>
+                    <td><input type="text" id="board12"></td>
+                    <td><input type="number" id="year12" min="1990" max="2035"></td>
+                    <td><input type="number" id="per12" min="0" max="100" step="0.01"></td>
+                </tr>
 
-<label>Upload Photo</label>
-<input type="file" id="photo" accept="image/*">
+                <tr>
+                    <td><input type="text" id="qualug" value="Graduation" readonly></td>
+                    <td><input type="text" id="boardug"></td>
+                    <td><input type="number" id="yearug" min="1990" max="2035"></td>
+                    <td><input type="number" id="perug" min="0" max="100" step="0.01"></td>
+                </tr>
 
-<label>Upload Signature</label>
-<input type="file" id="sign" accept="image/*">
+            </tbody>
+        </table>
 
-<div class="buttons">
-<button type="submit">Submit</button>
-<button type="reset">Reset</button>
-</div>
+        <br>
 
-</form>
+        <label for="photo">Upload Photo</label>
+        <input type="file" id="photo" accept=".jpg,.jpeg,.png" required>
+
+        <label for="sign">Upload Signature</label>
+        <input type="file" id="sign" accept=".jpg,.jpeg,.png" required>
+
+        <div class="buttons">
+            <button type="submit">Register</button>
+            <button type="reset">Clear Form</button>
+        </div>
+
+    </form>
 
 </div>
 
