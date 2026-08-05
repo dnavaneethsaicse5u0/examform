@@ -6,43 +6,51 @@ font-family:Arial,sans-serif;
 }
 
 body{
-background:#f4f7fa;
+background:#eaf4fc;
 padding:30px;
 }
 
 .container{
 width:80%;
 margin:auto;
-background:white;
+background:#ffffff;
 padding:25px;
-border-radius:10px;
-box-shadow:0 0 15px rgba(0,0,0,0.2);
+border-radius:12px;
+box-shadow:0 8px 20px rgba(0,0,0,0.15);
 }
 
 h1{
 text-align:center;
 margin-bottom:20px;
-color:#003366;
+color:#0d47a1;
 }
 
 h2{
 margin-top:20px;
 margin-bottom:10px;
-color:#003366;
+color:#1565c0;
 }
 
 label{
 display:block;
 margin-top:15px;
 font-weight:bold;
+color:#0d47a1;
 }
 
 input{
 width:100%;
 padding:10px;
 margin-top:5px;
-border:1px solid #ccc;
-border-radius:5px;
+border:1px solid #90caf9;
+border-radius:6px;
+background:#f8fbff;
+}
+
+input:focus{
+border-color:#00acc1;
+outline:none;
+box-shadow:0 0 5px rgba(0,172,193,0.4);
 }
 
 table{
@@ -52,17 +60,18 @@ margin-top:10px;
 }
 
 table,th,td{
-border:1px solid #999;
+border:1px solid #90caf9;
 }
 
 th{
-background:#003366;
+background:#1565c0;
 color:white;
 padding:10px;
 }
 
 td{
 padding:8px;
+background:#ffffff;
 }
 
 td input{
@@ -70,6 +79,7 @@ width:100%;
 border:none;
 outline:none;
 padding:8px;
+background:transparent;
 }
 
 .buttons{
@@ -81,27 +91,30 @@ button{
 padding:12px 25px;
 margin:10px;
 border:none;
-border-radius:5px;
+border-radius:6px;
 font-size:16px;
 cursor:pointer;
+transition:0.3s;
 }
 
+/* Submit Button */
 button[type="submit"]{
-background:#28a745;
+background:#00acc1;
 color:white;
 }
 
 button[type="submit"]:hover{
-background:#218838;
+background:#00838f;
 }
 
+/* Reset Button */
 button[type="reset"]{
-background:#dc3545;
+background:#ff9800;
 color:white;
 }
 
 button[type="reset"]:hover{
-background:#b52b38;
+background:#ef6c00;
 }
 
 @media(max-width:768px){
